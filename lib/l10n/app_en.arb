@@ -1,0 +1,153 @@
+{
+  "@@locale": "en",
+  "appTitle": "User Management",
+  "@appTitle": {
+    "description": "The title of the application"
+  },
+  "blocked": "Blocked",
+  "@blocked": {
+    "description": "Label for blocked users tab"
+  },
+  "unblocked": "Unblocked",
+  "@unblocked": {
+    "description": "Label for unblocked users tab"
+  },
+  "searchUsers": "Search users...",
+  "@searchUsers": {
+    "description": "Search bar placeholder"
+  },
+  "noUsersFound": "No users found",
+  "@noUsersFound": {
+    "description": "Message when no users are available"
+  },
+  "age": "Age",
+  "@age": {
+    "description": "Age label"
+  },
+  "years": "years",
+  "@years": {
+    "description": "Years unit"
+  },
+  "blockUser": "Block User",
+  "@blockUser": {
+    "description": "Block user action"
+  },
+  "unblockUser": "Unblock User",
+  "@unblockUser": {
+    "description": "Unblock user action"
+  },
+  "loading": "Loading...",
+  "@loading": {
+    "description": "Loading message"
+  },
+  "error": "Error loading data",
+  "@error": {
+    "description": "Error message"
+  },
+  "retry": "Retry",
+  "@retry": {
+    "description": "Retry button"
+  },
+  "darkMode": "Dark Mode",
+  "@darkMode": {
+    "description": "Dark mode label"
+  },
+  "lightMode": "Light Mode",
+  "@lightMode": {
+    "description": "Light mode label"
+  },
+  "language": "Language",
+  "@language": {
+    "description": "Language label"
+  },
+  "previous": "Previous",
+  "@previous": {
+    "description": "Previous page button tooltip"
+  },
+  "next": "Next",
+  "@next": {
+    "description": "Next page button tooltip"
+  },
+  "pageOf": "Page {current} of {total}",
+  "@pageOf": {
+    "description": "Page indicator showing current page and total pages",
+    "placeholders": {
+      "current": {
+        "type": "int",
+        "example": "1"
+      },
+      "total": {
+        "type": "int",
+        "example": "10"
+      }
+    }
+  },
+  "userBlockedSuccess": "User blocked successfully",
+  "@userBlockedSuccess": {
+    "description": "Success message when user is blocked"
+  },
+  "userUnblockedSuccess": "User unblocked successfully",
+  "@userUnblockedSuccess": {
+    "description": "Success message when user is unblocked"
+  },
+  "editUser": "Edit User",
+  "@editUser": {
+    "description": "Edit user button text"
+  },
+  "deleteUser": "Delete User",
+  "@deleteUser": {
+    "description": "Delete user button text"
+  },
+  "edit": "Edit",
+  "@edit": {
+    "description": "Edit button text"
+  },
+  "delete": "Delete",
+  "@delete": {
+    "description": "Delete button text"
+  },
+  "save": "Save",
+  "@save": {
+    "description": "Save button text"
+  },
+  "cancel": "Cancel",
+  "@cancel": {
+    "description": "Cancel button text"
+  },
+  "name": "Name",
+  "@name": {
+    "description": "Name field label"
+  },
+  "photoUrl": "Photo URL",
+  "@photoUrl": {
+    "description": "Photo URL field label"
+  },
+  "userUpdatedSuccess": "User updated successfully",
+  "@userUpdatedSuccess": {
+    "description": "Success message when user is updated"
+  },
+  "userDeletedSuccess": "User deleted successfully",
+  "@userDeletedSuccess": {
+    "description": "Success message when user is deleted"
+  },
+  "confirmDelete": "Are you sure you want to delete this user?",
+  "@confirmDelete": {
+    "description": "Confirmation message for user deletion"
+  },
+  "confirmDeleteTitle": "Delete User",
+  "@confirmDeleteTitle": {
+    "description": "Title for delete confirmation dialog"
+  },
+  "addUser": "Add User",
+  "@addUser": {
+    "description": "Add user button text"
+  },
+  "addNewUser": "Add New User",
+  "@addNewUser": {
+    "description": "Add new user screen title"
+  },
+  "userCreatedSuccess": "User created successfully",
+  "@userCreatedSuccess": {
+    "description": "Success message when user is created"
+  }
+}
